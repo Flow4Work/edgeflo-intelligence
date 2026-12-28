@@ -1,0 +1,111 @@
+{
+  "collectedAt": "2026-12-28",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/edgeflo-com",
+  "crosscheck": "https://www.similarweb.com/website/edgeflo.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 99520,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 99620,
+      "mom": 0.1
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      42.4
+    ],
+    [
+      "Social",
+      "소셜",
+      29
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      24.4
+    ],
+    [
+      "Referrals",
+      "추천 방문",
+      1.6
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      1.4
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      1.3
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      0
+    ],
+    [
+      "Email",
+      "이메일",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      22.1
+    ],
+    [
+      "India",
+      "인도",
+      18.8
+    ],
+    [
+      "South Africa",
+      "남아프리카공화국",
+      8.8
+    ],
+    [
+      "Germany",
+      "독일",
+      7
+    ],
+    [
+      "Indonesia",
+      "인도네시아",
+      5.2
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 472,
+    "pagesPerVisit": 5.68,
+    "bounceRate": 29.13
+  },
+  "funnelSource": "https://wellfound.com/jobs/4791193-head-of-growth-b2c-saas-edgeflo",
+  "terms": "https://www.edgeflo.com/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/edgeflo.com/overview/"
+  },
+  "targets": {
+    "visits": 150000,
+    "bounceRate": 25,
+    "referralAI": 8
+  },
+  "baselineVisits": 99620
+}

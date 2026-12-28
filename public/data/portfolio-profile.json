@@ -1,0 +1,22 @@
+{
+  "brand": "EdgeFlo",
+  "domain": "edgeflo.com",
+  "markets": [
+    "US",
+    "EU",
+    "SEA"
+  ],
+  "jobRole": "Head of Marketing (B2C SaaS)",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-27T16:12:28.042Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

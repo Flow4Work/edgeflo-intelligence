@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-28",
+  "source": "https://edgeflo.com",
+  "sourceRead": "2026-12-28T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 1250,
+  "perkOpens": 700,
+  "registeredUsers": 1250,
+  "livePerks": 71,
+  "monthlyVisitors": 99620,
+  "monthlyOpens": 0,
+  "catalogueCount": 10,
+  "top": [
+    [
+      "edgeflo",
+      3290
+    ],
+    [
+      "edgeflow",
+      2160
+    ],
+    [
+      "edge flow",
+      1450
+    ],
+    [
+      "edgefio",
+      340
+    ],
+    [
+      "should i build account buffer aggressively on prop firms",
+      210
+    ]
+  ],
+  "issues": [
+    {
+      "id": "seo-duplicate-titles",
+      "severity": "high",
+      "url": "https://www.edgeflo.com/pricing",
+      "title": "Every key page serves the homepage title/meta, and blog posts end with the default '- My Framer Site'",
+      "titleKo": "모든 주요 페이지가 홈과 같은 제목·메타를 쓰고, 블로그 글 제목은 기본값 '- My Framer Site'로 끝난다",
+      "reproduce": "View source of /pricing, /broker, /features/guardrails and /blog and compare <title>, meta description and og:title with the homepage; then open /blog/trade-management and read its <title>.",
+      "reproduceKo": "/pricing, /broker, /features/guardrails, /blog 소스의 <title>·meta description·og:title을 홈과 비교하고, /blog/trade-management의 <title>을 확인한다.",
+      "observed": "Pricing, broker, feature and blog pages all return <title>EdgeFlo. The Trading Superapp.</title> with the same 200+ character homepage meta description and og:title (canonicals are self-referencing). Blog articles are titled e.g. '3 Trade Management Methods (Pick the Right One) - My Framer Site' and also reuse the homepage description.",
+      "observedKo": "요금제·브로커·기능·블로그 페이지가 모두 <title>EdgeFlo. The Trading Superapp.</title>과 홈과 똑같은 200자 넘는 메타 설명, og:title을 반환한다(캐노니컬은 각 페이지 자기 참조). 블로그 글은 '3 Trade Management Methods (Pick the Right One) - My Framer Site'처럼 제목이 붙고 메타 설명도 홈 것을 재사용한다.",
+      "impact": "With 426 URLs in the sitemap (about 400 of them blog posts) every page competes in Google with the same snippet, so the main organic-search asset a Head of Growth would scale is under-used; the Framer placeholder suffix also looks unfinished in search results and shared links.",
+      "impactKo": "사이트맵에 426개 URL(약 400개가 블로그 글)이 있는데 모든 페이지가 같은 스니펫으로 구글에서 경쟁하므로, 그로스 책임자가 키워야 할 핵심 유기 검색 자산이 낭비된다. 'My Framer Site' 접미사는 검색 결과와 공유 링크에서 미완성처럼 보인다.",
+      "recommendation": "Give each template its own title and description ('Pricing | EdgeFlo', 'Guardrails | EdgeFlo', ...), replace the 'My Framer Site' suffix with 'EdgeFlo Blog' in Framer site settings, and add unique meta descriptions per page.",
+      "recommendationKo": "템플릿별로 고유한 제목·설명('Pricing | EdgeFlo', 'Guardrails | EdgeFlo' 등)을 넣고, Framer 사이트 설정에서 'My Framer Site' 접미사를 'EdgeFlo Blog'로 바꾸며, 페이지별 메타 설명을 따로 작성한다.",
+      "screenshot": null
+    },
+    {
+      "id": "market-scope-contradiction",
+      "severity": "medium",
+      "url": "https://www.edgeflo.com/video",
+      "title": "'Forex only for now' on the video page contradicts the 5 markets promised on the homepage FAQ",
+      "titleKo": "영상 페이지의 'Forex only for now'가 홈 FAQ의 5개 시장 지원과 충돌한다",
+      "reproduce": "Open /video and read the scrolling hero text; then open the homepage, expand 'What markets can I trade with EdgeFlo?' in the FAQ, and check the /broker intro.",
+      "reproduceKo": "/video를 열어 스크롤되는 히어로 문구를 읽고, 홈페이지 FAQ에서 'What markets can I trade with EdgeFlo?'를 펼친 뒤 /broker 도입부를 확인한다.",
+      "observed": "/video says 'Forex only for now. More markets coming soon.' The homepage FAQ answers 'EdgeFlo supports Forex, Indices, Crypto, Stocks, and Metals' and the hero lists 'Forex, Indices, Crypto, Stocks, Metals, Commodities'. /broker mixes both: 'supports Forex, Commodities, Indices, Crypto and Stocks on compatible brokers' is immediately followed by 'Forex trading only. More markets coming soon.'",
+      "observedKo": "/video에는 'Forex only for now. More markets coming soon.'이 나온다. 홈 FAQ는 'EdgeFlo supports Forex, Indices, Crypto, Stocks, and Metals'라고 답하고 히어로에는 'Forex, Indices, Crypto, Stocks, Metals, Commodities'가 나열된다. /broker는 두 문장을 붙여 놓았다. 'supports Forex, Commodities, Indices, Crypto and Stocks on compatible brokers' 바로 뒤에 'Forex trading only. More markets coming soon.'이 온다.",
+      "impact": "A trader who finds the ad landing page first is told forex only, while the site promises stocks and crypto; mismatched expectations hurt trial activation and are the kind of claim that needs to be consistent before paid spend scales.",
+      "impactKo": "광고 랜딩 페이지를 먼저 본 트레이더는 외환만 된다고 듣지만 사이트는 주식·크립토까지 된다고 약속한다. 기대 불일치가 트라이얼 활성화를 떨어뜨리고, 유료 광고를 키우기 전에 반드시 맞춰야 하는 주장이다.",
+      "recommendation": "Decide the true current scope per connection platform (cTrader vs TradeLocker) and state it the same way everywhere; replace the video-page line and the /broker line with one sentence such as 'Forex now on TradeLocker; more markets on cTrader'.",
+      "recommendationKo": "연결 플랫폼별(cTrader vs TradeLocker)로 실제 지원 범위를 확정해 모든 페이지에서 같은 문장으로 표기한다. 영상 페이지와 /broker 문구를 'Forex now on TradeLocker; more markets on cTrader' 같은 한 문장으로 통일한다.",
+      "screenshot": null
+    },
+    {
+      "id": "annual-free-month",
+      "severity": "medium",
+      "url": "https://www.edgeflo.com/pricing",
+      "title": "The 'Annually - 1 month free' toggle does not match the yearly totals",
+      "titleKo": "'Annually - 1 month free' 토글이 실제 연간 결제액과 맞지 않는다",
+      "reproduce": "Open /pricing and compare the Monthly/Annually toggle label with the card totals: Basic $32/month vs $385 billed yearly; Plus $54/month vs $649 billed yearly.",
+      "reproduceKo": "/pricing에서 Monthly/Annually 토글 라벨과 카드 금액을 비교한다. Basic 월 $32 vs 연 $385, Plus 월 $54 vs 연 $649.",
+      "observed": "The toggle is labelled 'Annually 1 month free' but annual billing equals 12 monthly payments: 12 x $32 = $384 (yearly $385) and 12 x $54 = $648 (yearly $649). No discounted monthly rate (e.g. $35 or $29) is shown anywhere on the page, and the only prices on the page are $32, $385, $54 and $649.",
+      "observedKo": "토글에는 'Annually 1 month free'라고 적혀 있지만 연간 결제액은 월간 12개월치와 같다. $32 x 12 = $384인데 연 $385, $54 x 12 = $648인데 연 $649다. 페이지 어디에도 할인된 월 환산가($35, $29 등)는 없고 표시된 가격은 $32, $385, $54, $649뿐이다.",
+      "impact": "Price-sensitive traders who do the maths see the discount promise fail just before a card-required trial checkout, which undercuts trust at the highest-intent moment.",
+      "impactKo": "계산기를 두드려 보는 가격 민감 트레이더는 카드 등록이 필요한 트라이얼 결제 직전에 할인 약속이 틀린 것을 발견한다. 구매 의도가 가장 높은 순간에 신뢰가 깎인다.",
+      "recommendation": "Either price annual at 11x monthly (about $352 and $594) or drop the '1 month free' label; also show the effective monthly rate on the annual side of the toggle.",
+      "recommendationKo": "연간 가격을 월간의 11배(약 $352, $594)로 책정하거나 '1 month free' 라벨을 없앤다. 연간 토글에 월 환산 실결제액도 함께 표시한다.",
+      "screenshot": null
+    },
+    {
+      "id": "broker-count-gap",
+      "severity": "medium",
+      "url": "https://www.edgeflo.com/broker",
+      "title": "'1,250+ brokers & prop firms' headline vs 140 names actually listed, all through two platforms",
+      "titleKo": "'1,250+ 브로커·프롭펌' 문구 vs 실제로 나열된 140개, 연결은 두 플랫폼뿐",
+      "reproduce": "Compare the homepage hero 'Works With 1,250+ Brokers & Prop Firms' and FAQ with the card lists on /broker (ids edgeflo-broker-list-tradelocker, edgeflo-broker-list-ctrader, edgeflo-firm-list-tradelocker, edgeflo-firm-list-ctrader).",
+      "reproduceKo": "홈 히어로의 'Works With 1,250+ Brokers & Prop Firms'과 FAQ를 /broker의 카드 목록(edgeflo-broker-list-tradelocker, -ctrader, edgeflo-firm-list-tradelocker, -ctrader)과 대조한다.",
+      "observed": "The /broker page renders 140 'Integration card' entries: 11 brokers under TradeLocker, 58 brokers under cTrader, 33 prop firms under TradeLocker and 38 prop firms under cTrader. The FAQ explains the 1,250+ figure as brokers reachable 'through cTrader and TradeLocker', but the listed names are far fewer and there is no search box on the list.",
+      "observedKo": "/broker 페이지에는 'Integration card' 항목이 140개 렌더된다. TradeLocker 브로커 11개, cTrader 브로커 58개, TradeLocker 프롭펌 33개, cTrader 프롭펌 38개다. FAQ는 1,250+가 'cTrader와 TradeLocker를 통해' 닿는 브로커 수라고 설명하지만 눈에 보이는 이름은 훨씬 적고 목록에 검색창이 없다.",
+      "impact": "A trader's first question is 'does it work with my broker'; a large headline next to a shorter unscoped list creates doubt, and the page offers no lead capture besides a generic 'Reach out'.",
+      "impactKo": "트레이더의 첫 질문은 '내 브로커도 되나'다. 큰 숫자 옆에 범위가 불분명한 짧은 목록이 있으면 의심이 생기고, 페이지에는 일반적인 'Reach out' 외에 리드 수집 장치가 없다.",
+      "recommendation": "Label the metric precisely ('1,250+ broker accounts reachable via TradeLocker & cTrader; 140 listed on this page'), add instant search/filter to the list, and turn 'Reach out' into an email-capture form for broker requests.",
+      "recommendationKo": "지표를 정확히 표기하고('TradeLocker·cTrader로 연결 가능한 브로커 계좌 1,250+, 이 페이지에 140개 표시'), 목록에 즉시 검색·필터를 넣으며, 'Reach out'을 브로커 요청 이메일 수집 폼으로 바꾼다.",
+      "screenshot": null
+    },
+    {
+      "id": "trial-card-autocharge",
+      "severity": "medium",
+      "url": "https://www.edgeflo.com/pricing",
+      "title": "7-day trial needs a card and auto-converts to a paid plan; that is only visible in bottom copy and the FAQ",
+      "titleKo": "7일 트라이얼은 카드 등록이 필요하고 유료제로 자동 전환되지만, 안내는 하단 문구와 FAQ에만 있다",
+      "reproduce": "On /pricing look at the plan card CTAs ('Start 7-Day Free Trial') and the price block, then scroll to the bottom CTA; on the homepage expand 'What happens after my 7-day trial?'.",
+      "reproduceKo": "/pricing에서 요금 카드 CTA('Start 7-Day Free Trial')와 가격 영역을 본 뒤 맨 아래 CTA까지 스크롤한다. 홈페이지에서는 'What happens after my 7-day trial?'을 펼친다.",
+      "observed": "Price cards only say 'Start 7-Day Free Trial' with no mention of a card. 'Card required. Cancel anytime.' appears only at the bottom of the page, the homepage FAQ answer says 'After your 7-day trial, your selected EdgeFlo plan begins automatically', and the pricing FAQ leads with 'Why does EdgeFlo require a card for the free trial?'.",
+      "observedKo": "요금 카드에는 'Start 7-Day Free Trial'만 있고 카드 언급이 없다. 'Card required. Cancel anytime.'은 페이지 맨 아래에만 나오고, 홈 FAQ 답변은 'After your 7-day trial, your selected EdgeFlo plan begins automatically'라고 말한다. 요금제 FAQ 첫 질문은 'Why does EdgeFlo require a card for the free trial?'이다.",
+      "impact": "Card-at-trial is the single biggest sign-up drop-off in B2C SaaS and auto-conversion is a refund and chargeback trigger; hiding both until after the click reduces trial starts and trust.",
+      "impactKo": "카드 등록을 요구하는 트라이얼은 B2C SaaS 가입 이탈의 최대 원인이고 자동 전환은 환불·지불거절 분쟁을 부른다. 클릭 후에야 알리면 트라이얼 시작률과 신뢰가 함께 떨어진다.",
+      "recommendation": "Put '7 days free, then $32 (or $54) a month. Card required, cancel anytime.' directly under each CTA and test a no-card trial for the Basic tier.",
+      "recommendationKo": "각 CTA 바로 아래에 '7일 무료 후 월 $32(또는 $54) 결제. 카드 등록 필요, 언제든 취소 가능'을 넣고 Basic 요금제로 카드 없는 트라이얼을 테스트한다.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "brokers & prop firms",
+      "labelKo": "연결 가능 브로커·프롭펌",
+      "display": "1,250+",
+      "value": 1250,
+      "sourceUrl": "https://www.edgeflo.com/",
+      "quote": "Works With 1,250+ Brokers & Prop Firms (FAQ: EdgeFlo connects to 1,250+ brokers and prop firms through cTrader and TradeLocker.)"
+    },
+    {
+      "label": "rule breaks flagged",
+      "labelKo": "차단된 규칙 위반",
+      "display": "700+",
+      "value": 700,
+      "sourceUrl": "https://www.edgeflo.com/video",
+      "quote": "700+ rule breaks flagged before they escalated."
+    },
+    {
+      "label": "founding traders",
+      "labelKo": "온보딩한 파운딩 트레이더",
+      "display": "71",
+      "value": 71,
+      "sourceUrl": "https://www.linkedin.com/jobs/view/head-of-growth-at-edgeflo-4329821150",
+      "quote": "We onboarded our first 71 founding traders and we're heading into a public launch in Feb."
+    },
+    {
+      "label": "product features",
+      "labelKo": "제품 기능 수",
+      "display": "11",
+      "value": 11,
+      "sourceUrl": "https://www.edgeflo.com/",
+      "quote": "Explore all 11 features below to see how EdgeFlo transforms the way you trade."
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "brokers & prop firms",
+    "registeredUsersKo": "연결 가능 브로커·프롭펌",
+    "perkOpensEn": "rule breaks flagged",
+    "perkOpensKo": "차단된 규칙 위반",
+    "livePerksEn": "founding traders",
+    "livePerksKo": "온보딩한 파운딩 트레이더",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

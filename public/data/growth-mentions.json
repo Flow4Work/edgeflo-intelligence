@@ -1,0 +1,646 @@
+{
+  "checkedAt": "2026-12-28",
+  "contentPages": [
+    [
+      "Home - EdgeFlo. The Trading Superapp.",
+      "홈 - EdgeFlo. The Trading Superapp.",
+      "https://www.edgeflo.com/"
+    ],
+    [
+      "Pricing - Basic $32/mo, Plus $54/mo",
+      "요금제 - Basic 월 $32, Plus 월 $54",
+      "https://www.edgeflo.com/pricing"
+    ],
+    [
+      "Supported Brokers & Prop Firms",
+      "지원 브로커·프롭펌 목록",
+      "https://www.edgeflo.com/broker"
+    ],
+    [
+      "Guardrails - enforce your trading rules",
+      "Guardrails - 트레이딩 규칙 강제",
+      "https://www.edgeflo.com/features/guardrails"
+    ],
+    [
+      "Smart Trading Platform - execute with guardrails",
+      "Smart Trading Platform - 가드레일과 함께 주문 실행",
+      "https://www.edgeflo.com/features/smart-trading-platform"
+    ],
+    [
+      "AI Trading Journal (Edge Journal)",
+      "AI 트레이딩 일지 (Edge Journal)",
+      "https://www.edgeflo.com/features/ai-trading-journal"
+    ],
+    [
+      "Learning & Mindset (Sanctuary, Academy)",
+      "학습·마인드셋 (Sanctuary, Academy)",
+      "https://www.edgeflo.com/features/learning-mindset"
+    ],
+    [
+      "Blog (400+ trading education articles)",
+      "블로그 (트레이딩 교육 글 400편 이상)",
+      "https://www.edgeflo.com/blog"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "TraderVue",
+      "price": "Silver $29.95/mo; Gold $49.95/mo",
+      "free": [
+        "One of the oldest trade journals (stocks, options, futures, forex) with broker sync, trade sharing and detailed reporting; Silver/Gold plans.",
+        "가장 오래된 매매일지 서비스 중 하나로 주식·옵션·선물·외환을 지원하고 브로커 동기화, 거래 공유, 상세 리포트를 제공한다. Silver/Gold 요금제."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.tradervue.com/site/pricing/",
+      "note": [
+        "One of the oldest trade journals (stocks, options, futures, forex) with broker sync, trade sharing and detailed reporting; Silver/Gold plans.",
+        "가장 오래된 매매일지 서비스 중 하나로 주식·옵션·선물·외환을 지원하고 브로커 동기화, 거래 공유, 상세 리포트를 제공한다. Silver/Gold 요금제."
+      ]
+    },
+    {
+      "name": "TraderSync",
+      "price": "Pro $29.95/mo (sale $14.97); Premium $49.95/mo; Elite $79.95/mo; billed annually, 7-day trial",
+      "free": [
+        "Trading journal plus 'Cypher' AI coach across stocks, options, futures, forex and crypto; markets a year-end sale and tiered plans.",
+        "주식·옵션·선물·외환·크립토를 아우르는 매매일지와 AI 코치 'Cypher'를 제공하며, 연말 할인과 단계별 요금제를 내세운다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://tradersync.com/pricing/",
+      "note": [
+        "Trading journal plus 'Cypher' AI coach across stocks, options, futures, forex and crypto; markets a year-end sale and tiered plans.",
+        "주식·옵션·선물·외환·크립토를 아우르는 매매일지와 AI 코치 'Cypher'를 제공하며, 연말 할인과 단계별 요금제를 내세운다."
+      ]
+    },
+    {
+      "name": "Edgewonk",
+      "price": "$35/mo or $197/yr (New Year promo $26.25/mo, $147.75/yr)",
+      "free": [
+        "Forex-focused trading journal with Chart Lab and Psychology Lab; claims to be the best-rated journal on the market.",
+        "차트 랩과 심리 랩을 갖춘 외환 중심 매매일지로, 시장 최고 평점 매매일지를 표방한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.edgewonk.com/pricing/",
+      "note": [
+        "Forex-focused trading journal with Chart Lab and Psychology Lab; claims to be the best-rated journal on the market.",
+        "차트 랩과 심리 랩을 갖춘 외환 중심 매매일지로, 시장 최고 평점 매매일지를 표방한다."
+      ]
+    },
+    {
+      "name": "TradeZella",
+      "price": "Essential $35/mo; Pro $59/mo (annual: $26 and $44.25 per month)",
+      "free": [
+        "The traffic leader in this set: trading journal, backtesting/playbook, trade replay and 'Zella AI'; 500+ broker and prop-firm integrations claimed.",
+        "이 비교군에서 트래픽 1위. 매매일지, 백테스팅·플레이북, 트레이드 리플레이, 'Zella AI'를 제공하고 500+ 브로커·프롭펌 연동을 주장한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.tradezella.com/pricing",
+      "note": [
+        "The traffic leader in this set: trading journal, backtesting/playbook, trade replay and 'Zella AI'; 500+ broker and prop-firm integrations claimed.",
+        "이 비교군에서 트래픽 1위. 매매일지, 백테스팅·플레이북, 트레이드 리플레이, 'Zella AI'를 제공하고 500+ 브로커·프롭펌 연동을 주장한다."
+      ]
+    },
+    {
+      "name": "TradesViz",
+      "price": "$19.99/mo and $29.99/mo (annual equivalents $14.99 and $22.49/mo); free plan",
+      "free": [
+        "Trading journal with AI coach, 600+ stats and a free forever trading simulator; monthly plans start at $19.99.",
+        "AI 코치, 600개 이상 통계, 무료 트레이딩 시뮬레이터를 갖춘 매매일지. 월 $19.99부터 시작한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://tradesviz.com/pricing",
+      "note": [
+        "Trading journal with AI coach, 600+ stats and a free forever trading simulator; monthly plans start at $19.99.",
+        "AI 코치, 600개 이상 통계, 무료 트레이딩 시뮬레이터를 갖춘 매매일지. 월 $19.99부터 시작한다."
+      ]
+    },
+    {
+      "name": "Trademetria",
+      "price": "Free; Basic $19.95/mo; Pro $29.95/mo (yearly $14.10 and $20.80 per month)",
+      "free": [
+        "Trading journal and portfolio tracker with a free plan, Basic and Pro tiers and broker auto-sync.",
+        "무료 요금제와 Basic·Pro 유료제, 브로커 자동 동기화를 제공하는 매매일지·포트폴리오 트래커."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.trademetria.com/pricing",
+      "note": [
+        "Trading journal and portfolio tracker with a free plan, Basic and Pro tiers and broker auto-sync.",
+        "무료 요금제와 Basic·Pro 유료제, 브로커 자동 동기화를 제공하는 매매일지·포트폴리오 트래커."
+      ]
+    },
+    {
+      "name": "Myfxbook",
+      "price": "Free; Strategy AI from $25/mo",
+      "free": [
+        "Forex trading-account analytics and community: connects MT4/5, cTrader and TradeLocker accounts, builds verified performance statistics and a trades journal, with an economic calendar and calculators; free, Strategy AI from $25/mo.",
+        "외환 트레이딩 계좌 분석·커뮤니티. MT4/5, cTrader, TradeLocker 계좌를 연결해 검증된 성과 통계와 매매 일지를 만들고 경제 캘린더·계산기를 제공한다. 무료이며 Strategy AI는 월 $25부터."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.myfxbook.com/features",
+      "note": [
+        "Forex trading-account analytics and community: connects MT4/5, cTrader and TradeLocker accounts, builds verified performance statistics and a trades journal, with an economic calendar and calculators; free, Strategy AI from $25/mo.",
+        "외환 트레이딩 계좌 분석·커뮤니티. MT4/5, cTrader, TradeLocker 계좌를 연결해 검증된 성과 통계와 매매 일지를 만들고 경제 캘린더·계산기를 제공한다. 무료이며 Strategy AI는 월 $25부터."
+      ]
+    },
+    {
+      "name": "TraderMake",
+      "price": "Novice free; Novice+ $6/mo; Trader $12/mo; PRO Trader $22/mo (annual includes 3 months free)",
+      "free": [
+        "Automated crypto trading journal: read-only exchange keys import every trade with charts, net PnL after fees and funding, an AI coach and voice notes; free Novice plan, paid tiers $6-22/mo.",
+        "크립토 자동 매매일지. 읽기 전용 거래소 키로 모든 거래를 차트·수수료·펀딩 반영 순손익과 함께 불러오고 AI 코치, 음성 메모를 제공한다. 무료 Novice 플랜, 유료 $6~22/월."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://tradermake.money/prices",
+      "note": [
+        "Automated crypto trading journal: read-only exchange keys import every trade with charts, net PnL after fees and funding, an AI coach and voice notes; free Novice plan, paid tiers $6-22/mo.",
+        "크립토 자동 매매일지. 읽기 전용 거래소 키로 모든 거래를 차트·수수료·펀딩 반영 순손익과 함께 불러오고 AI 코치, 음성 메모를 제공한다. 무료 Novice 플랜, 유료 $6~22/월."
+      ]
+    },
+    {
+      "name": "FX Blue",
+      "price": "Free (FX Blue Live, trade copier, simulator)",
+      "free": [
+        "Free forex trading toolkit: FX Blue Live analyses and publishes MT4/5 and cTrader account history with an equity curve, stats and risk metrics, alongside a trade copier, simulator, sentiment data and prop-challenge testing.",
+        "무료 외환 트레이딩 툴킷. FX Blue Live로 MT4/5·cTrader 계좌 내역을 분석·공개해 자산 곡선, 통계, 리스크 지표를 보여주고 트레이드 카피어, 시뮬레이터, 심리 데이터, 프롭 챌린지 테스트를 함께 제공한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.fxblue.com/live",
+      "note": [
+        "Free forex trading toolkit: FX Blue Live analyses and publishes MT4/5 and cTrader account history with an equity curve, stats and risk metrics, alongside a trade copier, simulator, sentiment data and prop-challenge testing.",
+        "무료 외환 트레이딩 툴킷. FX Blue Live로 MT4/5·cTrader 계좌 내역을 분석·공개해 자산 곡선, 통계, 리스크 지표를 보여주고 트레이드 카피어, 시뮬레이터, 심리 데이터, 프롭 챌린지 테스트를 함께 제공한다."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "TraderSync Issues",
+        "TraderSync Issues"
+      ],
+      "url": "https://www.reddit.com/r/RealDayTrading/comments/1xbtygg/tradersync_issues/",
+      "note": [
+        "r/RealDayTrading post calling out TraderSync's September interface overhaul and support that blames the user; comments compare alternatives.",
+        "r/RealDayTrading에서 TraderSync의 9월 UI 개편과 사용자 탓으로 돌리는 지원을 비판한 글. 댓글에서 대안 저널을 비교."
+      ]
+    },
+    {
+      "title": [
+        "Anyone else struggling with the new TraderSync?",
+        "Anyone else struggling with the new TraderSync?"
+      ],
+      "url": "https://www.reddit.com/r/RealDayTrading/comments/1x4ihlm/anyone_else_struggling_with_the_new_tradersync/",
+      "note": [
+        "r/RealDayTrading thread saying the new TraderSync feels buggy and less intuitive, with the author leaning toward switching journals.",
+        "새 TraderSync가 버그가 많고 직관성이 떨어진다며 다른 저널로 갈아탈까 고민한다는 r/RealDayTrading 글."
+      ]
+    },
+    {
+      "title": [
+        "Tradervue vs TraderSync vs TradeZella: which fits your review?",
+        "Tradervue vs TraderSync vs TradeZella: which fits your review?"
+      ],
+      "url": "https://www.reddit.com/r/Daytrading/comments/1xpydeq/tradervue_vs_tradersync_vs_tradezella_which_fits/",
+      "note": [
+        "r/Daytrading comparison arguing the three journals are post-session analysis tools and none of them acts at the moment of the trading decision.",
+        "세 저널 모두 사후 분석 도구라 의사결정이 이뤄지는 순간에 개입하지 못한다고 주장하는 r/Daytrading 비교 글."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/edgeflo",
+      "kind": [
+        "Official company page (2-10 employees, founded 2025)",
+        "공식 회사 페이지 (직원 2-10명, 2025년 설립)"
+      ]
+    },
+    {
+      "name": "Trustpilot",
+      "url": "https://www.trustpilot.com/review/edgeflo.com",
+      "kind": [
+        "Review profile (claimed Apr 2026, 2 reviews, TrustScore 3.8)",
+        "리뷰 프로필 (2026년 4월 등록, 리뷰 2건, TrustScore 3.8)"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@edgefloai",
+      "kind": [
+        "Official channel",
+        "공식 채널"
+      ]
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/edgeflo.ai",
+      "kind": [
+        "Official profile (8 posts, 2,108 followers)",
+        "공식 계정 (게시물 8개, 팔로워 2,108명)"
+      ]
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/edgefloai",
+      "kind": [
+        "Official profile (505 posts, joined Sep 2025)",
+        "공식 계정 (게시물 505개, 2025년 9월 가입)"
+      ]
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@edgeflo.ai",
+      "kind": [
+        "Official profile (1,691 followers, 6,007 likes)",
+        "공식 계정 (팔로워 1,691명, 좋아요 6,007개)"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Guided activation checklist on first login",
+        "첫 로그인 활성화 체크리스트"
+      ],
+      "body": [
+        "The homepage promises a start in 3 steps and 60 seconds, yet the product has 11 modules (Trading, Guardrails, Journal, Dashboard, News, Notebook, FloAI, Sanctuary, Academy, Performance, Edge Trade Plan). A new trader on a 7-day trial can stall before connecting a broker or saving a first guardrail.",
+        "홈페이지는 3단계, 60초면 시작한다고 말하지만 제품에는 11개 모듈(트레이딩, 가드레일, 저널, 대시보드, 뉴스, 노트북, FloAI, Sanctuary, Academy, Performance, Edge Trade Plan)이 있다. 7일 트라이얼 사용자는 브로커 연결이나 첫 가드레일 저장 전에 멈출 수 있다."
+      ],
+      "hypothesis": [
+        "A short guided checklist that pushes connect broker, save one guardrail and log a first note lifts activation rate.",
+        "브로커 연결, 가드레일 하나 저장, 첫 메모 작성을 미는 짧은 체크리스트가 활성화율을 높인다."
+      ],
+      "test": [
+        "A/B test a first-login checklist against the current first-login screen, 50/50 split of new trials for two weeks; read only after 200 trial users per arm.",
+        "첫 로그인 체크리스트와 현재 첫 로그인 화면을 새 트라이얼 기준 50/50으로 2주간 A/B 테스트하고, 군당 트라이얼 사용자 200명이 찬 뒤에만 결과를 읽는다."
+      ],
+      "kpi": [
+        "Activation rate, defined as broker connected plus first guardrail saved",
+        "활성화율(브로커 연결과 첫 가드레일 저장 완료)"
+      ],
+      "guardrail": [
+        "Trial-to-paid rate must not drop and support tickets per signup stay flat",
+        "트라이얼 유료 전환율이 떨어지지 않고 가입당 문의 수가 유지되어야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "onboarding-friction",
+          "activation-drop"
+        ],
+        "reviewTopics": [
+          "onboarding",
+          "activation"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Anchor the annual plan at trial end",
+        "트라이얼 종료에 연간 플랜 배치"
+      ],
+      "body": [
+        "The pricing page lists annual billing at $385 for Basic and $649 for Plus with one month free, while the trial gives only 7 days to decide. Whether annual billing is shown at the moment of conversion is not tested yet.",
+        "요금 페이지는 Basic 연간 $385, Plus 연간 $649에 한 달 무료를 안내하지만 트라이얼은 7일 안에 결정해야 한다. 전환 시점에 연간 결제를 함께 보여 주는 안은 아직 테스트되지 않았다."
+      ],
+      "hypothesis": [
+        "Showing the annual plan with one month free beside monthly at trial end lifts trial-to-paid rate and annual share without raising early cancellations.",
+        "트라이얼 종료 시 월간 옆에 한 달 무료 연간 플랜을 함께 보여 주면 조기 해지 증가 없이 유료 전환율과 연간 비중이 오른다."
+      ],
+      "test": [
+        "A/B test the trial-end screen: monthly plans only as control versus annual with one month free beside monthly as variant; 50/50 for two weeks, read after 150 paid conversions or 30 days.",
+        "트라이얼 종료 화면을 월간만 보여 주는 대조군과 월간 옆에 한 달 무료 연간을 보여 주는 실험군으로 50/50로 2주간 A/B 테스트하고, 유료 전환 150건 또는 30일 뒤에 읽는다."
+      ],
+      "kpi": [
+        "Trial-to-paid conversion rate and share of annual subscriptions",
+        "트라이얼 유료 전환율과 연간 구독 비중"
+      ],
+      "guardrail": [
+        "Refund rate and cancellation within 30 days must not rise",
+        "환불률과 30일 내 해지율이 오르지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-annual-visibility"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "billing"
+        ],
+        "pages": [
+          1
+        ],
+        "keywords": 2,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Lead the pricing page with loss avoided",
+        "요금 페이지를 손실 방지 문장으로 시작"
+      ],
+      "body": [
+        "The pricing page opens with the feature list and plan cards; the outcome line 'If EdgeFlo saves you from one big loss, it pays for itself' sits below the plans. The homepage already sells the blocked revenge trade story with a $1,250 loss versus stopping at -$250.",
+        "요금 페이지는 기능 목록과 플랜 카드로 시작하고, '큰 손실 한 번만 막아도 본전'이라는 성과 문장은 플랜 아래에 있다. 홈페이지는 이미 $1,250 손실과 -$250에서 멈추는 대비로 복수 매매 차단 이야기를 팔고 있다."
+      ],
+      "hypothesis": [
+        "Leading the pricing page with the blocked-loss outcome and moving the pay-for-itself line above the plans lifts the share of pricing visitors who start a trial.",
+        "요금 페이지를 손실 차단 성과로 시작하고 본전 문장을 플랜 위로 올리면 요금 페이지 방문자 중 트라이얼 시작 비율이 오른다."
+      ],
+      "test": [
+        "A/B test the pricing hero: current copy as control versus loss-avoided headline with the pay-for-itself line above plans as variant; 50/50 on all pricing visitors for two weeks.",
+        "요금 페이지 상단을 현재 문구 대조군과 손실 방지 헤드라인에 본전 문장을 플랜 위로 올린 실험군으로 50/50로 2주간 요금 방문자 전체에 A/B 테스트한다."
+      ],
+      "kpi": [
+        "Pricing page to trial-start rate",
+        "요금 페이지 대비 트라이얼 시작률"
+      ],
+      "guardrail": [
+        "Trial quality holds: broker connection rate within 3 days stays flat",
+        "트라이얼 질 유지: 3일 내 브로커 연결율이 떨어지지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-hero-copy"
+        ],
+        "reviewTopics": [
+          "pricing"
+        ],
+        "pages": [
+          1
+        ],
+        "keywords": 2,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Show outcome proof from real traders",
+        "실제 트레이더 성과 후기로 교체"
+      ],
+      "body": [
+        "Homepage testimonials are warm but mostly early reactions such as 'Can't wait to start using this' and 'Really hyped', with few concrete behaviour changes. The most specific proof is Kyme Rowe's daily journaling routine and Jhun's note that the AI gives an honest discipline review.",
+        "홈페이지 후기는 따뜻하지만 '빨리 써 보고 싶다', '정말 기대된다' 같은 초기 반응이 대부분이고 구체적인 행동 변화는 적다. 가장 구체적인 근거는 Kyme Rowe의 매일 일지 루틴과 Jhun이 AI가 규율을 솔직하게 리뷰해 준다고 한 점이다."
+      ],
+      "hypothesis": [
+        "Replacing early reaction quotes with specific habit or outcome proof lifts the landing page to signup rate.",
+        "초기 반응 후기를 구체적인 습관·성과 근거로 바꾸면 랜딩 페이지 대비 가입률이 오른다."
+      ],
+      "test": [
+        "Alternate the testimonial block: current mixed quotes versus outcome-specific proof with named traders for two weeks, 50/50 across paid and organic landing traffic.",
+        "후기 영역을 현재 혼합 후기와 이름이 붙은 구체적 성과 후기로 2주간 교차 노출하고, 유료·자연 유입 랜딩 트래픽 전체에 50/50로 배분한다."
+      ],
+      "kpi": [
+        "Landing page to signup rate",
+        "랜딩 페이지 대비 가입률"
+      ],
+      "guardrail": [
+        "Bounce rate must not rise",
+        "이탈률이 오르지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "social-proof-specificity"
+        ],
+        "reviewTopics": [
+          "trust",
+          "proof"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 1,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Clarify the broker connection promise",
+        "브로커 연결 문구 명확화"
+      ],
+      "body": [
+        "The hero says EdgeFlo works with 1,250+ brokers and prop firms, while the pricing detail says accounts connect via TradeLocker or cTrader. A trader who reads both may doubt whether their own broker is supported.",
+        "홈페이지 상단은 1,250개 이상 브로커·프롭펌과 연동된다고 말하지만 요금 상세에는 TradeLocker 또는 cTrader로 계정을 연결한다고 적혀 있다. 두 문구를 모두 본 트레이더는 자기 브로커가 되는지 의심할 수 있다."
+      ],
+      "hypothesis": [
+        "Adding 'via TradeLocker or cTrader' next to the hero claim and CTA reduces bounce and lifts broker connection rate.",
+        "홈페이지 상단 문구와 버튼 옆에 'TradeLocker 또는 cTrader 경유'를 덧붙이면 이탈률이 내려가고 브로커 연결률이 오른다."
+      ],
+      "test": [
+        "A/B test hero subline and CTA micro-copy with the connection clarification; 50/50 on cold traffic for two weeks, compare bounce and broker connection rate.",
+        "홈페이지 상단 보조 문구와 버튼 미세 문구에 연결 방식을 덧붙인 안을 50/50로 신규 트래픽에 2주간 A/B 테스트하고 이탈률과 브로커 연결률을 비교한다."
+      ],
+      "kpi": [
+        "Bounce rate and broker connection rate",
+        "이탈률과 브로커 연결률"
+      ],
+      "guardrail": [
+        "Trial signup rate must not fall",
+        "트라이얼 가입률이 떨어지지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "hero-broker-claim"
+        ],
+        "reviewTopics": [
+          "trust",
+          "brokers"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 2,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Sell Guardrails to funded traders",
+        "펀딩 트레이더에게 가드레일 소구"
+      ],
+      "body": [
+        "Funded traders are one of the four audiences the homepage names, with a specific promise: stay within your risk limits and protect the account you worked to earn. The homepage message itself is general trading discipline.",
+        "펀딩 트레이더는 홈페이지가 명시한 네 대상 중 하나이며, 리스크 한도를 지키고 애써 딴 계좌를 보호하라는 구체적인 약속이 있다. 다만 홈페이지 메시지 자체는 일반적인 트레이딩 규율에 맞춰져 있다."
+      ],
+      "hypothesis": [
+        "A funded-trader specific ad angle and landing message yields a lower CAC per trial start than the general discipline angle.",
+        "펀딩 트레이더에 맞춘 광고 각도와 랜딩 메시지가 일반 규율 각도보다 트라이얼 시작당 CAC가 낮다."
+      ],
+      "test": [
+        "Run paid social with two message angles, general discipline versus funded account protection, each to its own audience; equal budget for two weeks, compare CAC per trial start.",
+        "유료 소셜에서 일반 규율과 펀딩 계좌 보호 두 메시지 각도를 각각 맞는 타깃에 같은 예산으로 2주간 집행하고 트라이얼 시작당 CAC를 비교한다."
+      ],
+      "kpi": [
+        "CAC per trial start by message angle",
+        "메시지 각도별 트라이얼 시작당 CAC"
+      ],
+      "guardrail": [
+        "Do not scale before payback fits inside LTV; pause any ad set above target CAC for three days",
+        "LTV 안에서 회수되기 전에는 증액하지 않고 목표 CAC를 3일 넘긴 광고 세트는 중지한다"
+      ],
+      "evidence": {
+        "audit": [
+          "segment-message-fit"
+        ],
+        "reviewTopics": [
+          "targeting"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 2,
+        "competitors": true,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "edgeflo|edge flo|edgeflo\\.com"
+    },
+    {
+      "id": "discipline",
+      "name": [
+        "Trading discipline",
+        "트레이딩 규율"
+      ],
+      "color": "#8a5a44",
+      "match": "trading discipline|disciplined trader|trading rules|revenge trading|stop revenge trading|overtrading"
+    },
+    {
+      "id": "guardrails",
+      "name": [
+        "Guardrails and risk",
+        "가드레일·리스크"
+      ],
+      "color": "#b0893a",
+      "match": "trading guardrail|trade guardrail|daily loss limit|max loss rule|risk management for traders|prop firm risk rules"
+    },
+    {
+      "id": "journal",
+      "name": [
+        "Trading journal",
+        "매매 일지"
+      ],
+      "color": "#5b7f95",
+      "match": "trading journal|trade journal|trading log|trading analytics|performance report"
+    },
+    {
+      "id": "ai-coach",
+      "name": [
+        "AI trading coach",
+        "AI 트레이딩 코치"
+      ],
+      "color": "#7c5c8a",
+      "match": "ai trading coach|ai trading assistant|trading coach|floai|ai journal"
+    },
+    {
+      "id": "funded",
+      "name": [
+        "Funded traders",
+        "펀딩 트레이더"
+      ],
+      "color": "#a05252",
+      "match": "funded trader|funded account|prop firm|prop trader|ftmo|fundingpips"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#6b7280",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "discipline",
+    "guardrails",
+    "journal",
+    "ai-coach",
+    "funded",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

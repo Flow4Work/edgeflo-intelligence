@@ -1,0 +1,85 @@
+{
+  "collectedAt": "2026-12-28",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "title": {
+    "en": "Emerging Trading Discipline Demand",
+    "ko": "떠오르는 트레이딩 디시플린 수요"
+  },
+  "window": {
+    "last": [
+      "2026-11-27",
+      "2026-12-26"
+    ],
+    "prev": [
+      "2026-10-28",
+      "2026-11-26"
+    ]
+  },
+  "metric": "Google Trends search interest index (each query's 60-day peak = 100), 30-day average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(키워드별 최근 60일 최고치=100), 30일 평균",
+  "tested": 74,
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "2027 goals",
+      "en": "2027 goals",
+      "ko": "2027년 목표",
+      "shortEn": "2027 goals",
+      "shortKo": "2027년 목표",
+      "prev": 23.1,
+      "last": 51.6,
+      "growth": 123.2,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "overnight trading",
+      "en": "Overnight trading",
+      "ko": "오버나이트 매매",
+      "shortEn": "Overnight trading",
+      "shortKo": "오버나이트 매매",
+      "prev": 12.4,
+      "last": 18.5,
+      "growth": 49.5,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "trading 2027",
+      "en": "Trading 2027",
+      "ko": "2027년 트레이딩",
+      "shortEn": "Trading 2027",
+      "shortKo": "2027년 트레이딩",
+      "prev": 60.1,
+      "last": 73.8,
+      "growth": 22.8,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "habit tracker",
+      "en": "Habit tracker",
+      "ko": "습관 트래커",
+      "shortEn": "Habit tracker",
+      "shortKo": "습관 트래커",
+      "prev": 54.3,
+      "last": 64.2,
+      "growth": 18.3,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "ai trading bot",
+      "en": "AI trading bot",
+      "ko": "AI 트레이딩 봇",
+      "shortEn": "AI trading bot",
+      "shortKo": "AI 트레이딩 봇",
+      "prev": 55.7,
+      "last": 63.9,
+      "growth": 14.7,
+      "breakout": false
+    }
+  ]
+}

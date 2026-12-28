@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://wellfound.com/jobs/4791193-head-of-growth-b2c-saas-edgeflo",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "landing_view",
+      "First visible section of a landing or pricing page per session",
+      "client",
+      "locale,utm_source,utm_campaign,device"
+    ],
+    [
+      "signup_started",
+      "User opens the signup or trial form",
+      "client",
+      "referrer,plan_hint"
+    ],
+    [
+      "signup_completed",
+      "Account created and 7-day trial started",
+      "server",
+      "plan,referral_code,utm_source"
+    ],
+    [
+      "broker_connect_started",
+      "User opens broker connection via TradeLocker or cTrader",
+      "client",
+      "broker,plan"
+    ],
+    [
+      "broker_connected",
+      "First broker account linked successfully",
+      "server",
+      "broker,plan,days_since_signup"
+    ],
+    [
+      "guardrail_created",
+      "User saves a first guardrail rule set",
+      "server",
+      "rule_type,plan"
+    ],
+    [
+      "trade_blocked",
+      "Guardrail blocks or closes a trade in a session",
+      "server",
+      "rule_type,symbol"
+    ],
+    [
+      "activation_completed",
+      "User completes the agreed activation milestone",
+      "server",
+      "days_since_signup,channel"
+    ],
+    [
+      "trial_checkout_viewed",
+      "Trial user opens the plan selection screen",
+      "client",
+      "plan,annual_flag,days_left"
+    ],
+    [
+      "subscription_started",
+      "Trial converts to a paid subscription",
+      "server",
+      "plan,billing_interval,days_in_trial"
+    ],
+    [
+      "subscription_cancelled",
+      "Paid subscription cancelled or trial ends unpaid",
+      "server",
+      "plan,reason_code,lifetime_days"
+    ],
+    [
+      "winback_email_clicked",
+      "Expired trial user clicks a win-back email",
+      "client",
+      "email_step,campaign"
+    ]
+  ]
+}

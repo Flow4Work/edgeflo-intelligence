@@ -1,0 +1,759 @@
+{
+ "reviews": [
+  {
+   "id": "tp-6b004624275ba0ab58d8df88",
+   "companyId": "edgeflo",
+   "company": "EdgeFlo",
+   "platform": "Trustpilot",
+   "rating": 5,
+   "date": "2026-11-20",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "This app is an absolute game changer!",
+   "titleI18n": [
+    "This app is an absolute game changer!",
+    "이 앱은 정말 게임 체인저예요!"
+   ],
+   "summary": [
+    "The reviewer says EdgeFlo combines smooth chart execution, drag-to-adjust SL/TP, journaling, daily guardrails (max trades per day, max daily loss) and EdgeScore weekly AI discipline reports into one system that stops emotional overtrading, and calls it a complete trading app.",
+    "차트 실행, 드래그로 조정하는 손절·익절, 저널링, 일일 가드레일(하루 최대 거래 수·최대 일 손실), EdgeScore와 주간 AI 규율 리포트가 하나로 묶여 감정적 과매매를 막아준다고 평가하며 \"완성형 트레이딩 앱\"이라고 총평한 리뷰."
+   ],
+   "text": "The reviewer says EdgeFlo combines smooth chart execution, drag-to-adjust SL/TP, journaling, daily guardrails (max trades per day, max daily loss) and EdgeScore weekly AI discipline reports into one system that stops emotional overtrading, and calls it a complete trading app.",
+   "topic": "value",
+   "url": "https://www.trustpilot.com/reviews/6b004624275ba0ab58d8df88",
+   "listingUrl": "https://www.trustpilot.com/reviews/6b004624275ba0ab58d8df88",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6ae02c78ddad8b66643dfff0",
+   "companyId": "edgeflo",
+   "company": "EdgeFlo",
+   "platform": "Trustpilot",
+   "rating": 5,
+   "date": "2026-10-27",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "This is a great app!",
+   "titleI18n": [
+    "This is a great app!",
+    "정말 좋은 앱이에요!"
+   ],
+   "summary": [
+    "A reviewer who finds order placement far easier than on MT5 or cTrader praises EdgeFlo for shipping improvements, acting on user feedback and fixing bugs proactively, and asks for backtesting plus keeping old journal notes when a broker connection is removed.",
+    "MT5나 cTrader에서 직접 주문하기보다 훨씬 편하게 주문한다며, 기능 개선과 사용자 피드백 반영, 버그의 선제적 수정을 칭찬함. 동시에 백테스팅 도입과 브로커 연동 해제 후에도 기존 저널 노트·데이터 보존을 요청한 리뷰."
+   ],
+   "text": "A reviewer who finds order placement far easier than on MT5 or cTrader praises EdgeFlo for shipping improvements, acting on user feedback and fixing bugs proactively, and asks for backtesting plus keeping old journal notes when a broker connection is removed.",
+   "topic": "value",
+   "url": "https://www.trustpilot.com/reviews/6ae02c78ddad8b66643dfff0",
+   "listingUrl": "https://www.trustpilot.com/reviews/6ae02c78ddad8b66643dfff0",
+   "collectedAt": "2026-12-28"
+  }
+ ],
+ "ratings": [
+  {
+   "companyId": "edgeflo",
+   "company": "EdgeFlo",
+   "platform": "Trustpilot",
+   "rating": 3.8,
+   "reviewCount": 2,
+   "url": "https://www.trustpilot.com/review/edgeflo.com",
+   "collectedAt": "2026-12-28",
+   "distribution": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 100
+   },
+   "notes": "TrustScore 3.8 \"Great\" from 2 reviews, both 5-star (100%). Claimed profile since Apr 2026; Trustpilot shows \"No recent history of asking for reviews\". Read in the browser because fetch/webfetch returned 403."
+  }
+ ],
+ "feedback": [],
+ "checkedAt": "2026-12-28",
+ "officialSources": [
+  {
+   "url": "https://www.edgeflo.com/pricing",
+   "type": "official website"
+  },
+  {
+   "url": "https://wellfound.com/jobs/4791193-head-of-growth-b2c-saas-edgeflo",
+   "type": "job description"
+  }
+ ],
+ "competitorReviews": [
+  {
+   "id": "tp-6b0ed416ef51545e230d3358",
+   "companyId": "tradezella",
+   "company": "TradeZella",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-12-01",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Basic service and be aware",
+   "titleI18n": [
+    "Basic service and be aware",
+    "기본적인 서비스, 그리고 주의할 점"
+   ],
+   "summary": [
+    "The reviewer calls the service very basic and warns that their debit card was compromised at the same moment as the TradeZella payment.",
+    "서비스가 매우 기본적이라고 평가하며, TradeZella 결제와 같은 순간에 체크카드가 유출됐다고 경고하는 리뷰."
+   ],
+   "text": "The reviewer calls the service very basic and warns that their debit card was compromised at the same moment as the TradeZella payment.",
+   "topic": "trust",
+   "url": "https://www.trustpilot.com/reviews/6b0ed416ef51545e230d3358",
+   "listingUrl": "https://www.trustpilot.com/reviews/6b0ed416ef51545e230d3358",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6af54f797e0cd31f2f6652be",
+   "companyId": "tradezella",
+   "company": "TradeZella",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-11-12",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "DO NOT get this waste of time",
+   "titleI18n": [
+    "DO NOT get this waste of time",
+    "시간 낭비, 절대 사지 마세요"
+   ],
+   "summary": [
+    "The reviewer says the product does not deliver what it promises and would give it minus five stars.",
+    "약속한 기능을 전혀 제공하지 않는다며 -5점을 주고 싶다고 말하는 리뷰."
+   ],
+   "text": "The reviewer says the product does not deliver what it promises and would give it minus five stars.",
+   "topic": "value",
+   "url": "https://www.trustpilot.com/reviews/6af54f797e0cd31f2f6652be",
+   "listingUrl": "https://www.trustpilot.com/reviews/6af54f797e0cd31f2f6652be",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6ad28ced95b7f825c1f8c606",
+   "companyId": "tradezella",
+   "company": "TradeZella",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-10-16",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Unreliable",
+   "titleI18n": [
+    "Unreliable",
+    "신뢰할 수 없음"
+   ],
+   "summary": [
+    "After two months the reviewer says trade-history import is \"butchered\" so the numbers are unreliable, flaws keep piling up, and support that used to be good has become non-existent.",
+    "두 달간 사용해 보니 거래 내역 가져오기가 엉망이라 수치를 믿을 수 없고, 결함만 쌓이는데 과거엔 좋았던 고객지원이 사라졌다고 주장하는 리뷰."
+   ],
+   "text": "After two months the reviewer says trade-history import is \"butchered\" so the numbers are unreliable, flaws keep piling up, and support that used to be good has become non-existent.",
+   "topic": "reliability",
+   "url": "https://www.trustpilot.com/reviews/6ad28ced95b7f825c1f8c606",
+   "listingUrl": "https://www.trustpilot.com/reviews/6ad28ced95b7f825c1f8c606",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6ac0d207be13703ff2a53be8",
+   "companyId": "tradezella",
+   "company": "TradeZella",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-10-03",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "very basic sotware",
+   "titleI18n": [
+    "very basic sotware",
+    "너무 기본적인 소프트웨어"
+   ],
+   "summary": [
+    "The reviewer says the software is very basic and is only known because of its owner, and calls the AI bot dreadful.",
+    "소프트웨어가 매우 기본적이고 오너의 유명세 덕에 알려졌을 뿐이라며 AI 봇도 형편없다고 평가한 리뷰."
+   ],
+   "text": "The reviewer says the software is very basic and is only known because of its owner, and calls the AI bot dreadful.",
+   "topic": "value",
+   "url": "https://www.trustpilot.com/reviews/6ac0d207be13703ff2a53be8",
+   "listingUrl": "https://www.trustpilot.com/reviews/6ac0d207be13703ff2a53be8",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6abc9d448662c3fbe036fd58",
+   "companyId": "tradezella",
+   "company": "TradeZella",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-09-30",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Rate limiting me when im literally just trying to toggle off an account",
+   "titleI18n": [
+    "Rate limiting me when im literally just trying to toggle off an account",
+    "계좌 하나 끄려는데 속도 제한이라니"
+   ],
+   "summary": [
+    "The reviewer complains about constant syncing problems, dates that keep resetting and rate limits while simply toggling an account, and says the $300 subscription is not worth it.",
+    "단순히 계좌를 꺼 두려는데 속도 제한이 걸리고, 동기화 오류와 날짜 초기화가 반복된다며 연 $300 구독료가 아깝다고 말하는 리뷰."
+   ],
+   "text": "The reviewer complains about constant syncing problems, dates that keep resetting and rate limits while simply toggling an account, and says the $300 subscription is not worth it.",
+   "topic": "reliability",
+   "url": "https://www.trustpilot.com/reviews/6abc9d448662c3fbe036fd58",
+   "listingUrl": "https://www.trustpilot.com/reviews/6abc9d448662c3fbe036fd58",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6aaad35df07db4076c0c4bf3",
+   "companyId": "tradezella",
+   "company": "TradeZella",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-09-16",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "*WAS NOT EASY TO SET UP - NO CUSTOMER SERVICE--ZERO",
+   "titleI18n": [
+    "*WAS NOT EASY TO SET UP - NO CUSTOMER SERVICE--ZERO",
+    "셋업부터 어려움, 고객지원 제로"
+   ],
+   "summary": [
+    "The reviewer says setup was hard, the chat widget blocked the screen, live chat showed a two-hour wait, there is no phone number and the design is poor.",
+    "초기 설정이 어렵고 채팅창이 화면을 가리며, 라이브채팅 대기 2시간에 전화번호도 없고 디자인도 형편없다고 비판한 리뷰."
+   ],
+   "text": "The reviewer says setup was hard, the chat widget blocked the screen, live chat showed a two-hour wait, there is no phone number and the design is poor.",
+   "topic": "onboarding",
+   "url": "https://www.trustpilot.com/reviews/6aaad35df07db4076c0c4bf3",
+   "listingUrl": "https://www.trustpilot.com/reviews/6aaad35df07db4076c0c4bf3",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6a6bb980734c9a78f98964ec",
+   "companyId": "tradezella",
+   "company": "TradeZella",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-07-30",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "I gave this app and especially the customer support, a very good review only a few weeks ago",
+   "titleI18n": [
+    "I gave this app and especially the customer support, a very good review only a few weeks ago",
+    "몇 주 전 좋은 리뷰를 줬지만"
+   ],
+   "summary": [
+    "A reviewer who had praised the support weeks earlier says reported issues now get no attention at all.",
+    "몇 주 전 고객지원을 칭찬했던 작성자가, 이후 보고한 여러 문제가 전혀 처리되지 않고 있다고 말하는 리뷰."
+   ],
+   "text": "A reviewer who had praised the support weeks earlier says reported issues now get no attention at all.",
+   "topic": "support",
+   "url": "https://www.trustpilot.com/reviews/6a6bb980734c9a78f98964ec",
+   "listingUrl": "https://www.trustpilot.com/reviews/6a6bb980734c9a78f98964ec",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6a663a87a6ab54e12997adcc",
+   "companyId": "tradezella",
+   "company": "TradeZella",
+   "platform": "Trustpilot",
+   "rating": 2,
+   "date": "2026-07-26",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "TradeZella AI Destroyed My Trading Statistics",
+   "titleI18n": [
+    "TradeZella AI Destroyed My Trading Statistics",
+    "TradeZella AI가 제 트레이딩 통계를 망쳤습니다"
+   ],
+   "summary": [
+    "The reviewer says automated Zella AI tagging lagged and applied contradictory tags to about 200 trades, and with no reliable undo or restore they may have to rebuild the tagging manually.",
+    "Zella AI 자동 태깅이 지연되며 약 200건의 거래에 모순된 태그를 붙여 통계를 못 쓰게 만들었고, 실행취소·복원 기능이 없어 수동으로 다시 작업해야 한다는 리뷰."
+   ],
+   "text": "The reviewer says automated Zella AI tagging lagged and applied contradictory tags to about 200 trades, and with no reliable undo or restore they may have to rebuild the tagging manually.",
+   "topic": "reliability",
+   "url": "https://www.trustpilot.com/reviews/6a663a87a6ab54e12997adcc",
+   "listingUrl": "https://www.trustpilot.com/reviews/6a663a87a6ab54e12997adcc",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6aceb00ec7958b30c7e137bd",
+   "companyId": "tradersync",
+   "company": "TraderSync",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-10-14",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Do not spend your money on this…",
+   "titleI18n": [
+    "Do not spend your money on this…",
+    "이 돈 쓰지 마세요"
+   ],
+   "summary": [
+    "The reviewer says the platform cannot print entries and exits properly, making research or backtesting impossible, and that the TraderSync manager does not respond or fix anything.",
+    "진입·청산 가격이 제대로 표시되지 않아 리서치나 백테스팅이 불가능하고, TraderSync 담당자가 응답도 수정도 하지 않는다고 주장하는 리뷰."
+   ],
+   "text": "The reviewer says the platform cannot print entries and exits properly, making research or backtesting impossible, and that the TraderSync manager does not respond or fix anything.",
+   "topic": "reliability",
+   "url": "https://www.trustpilot.com/reviews/6aceb00ec7958b30c7e137bd",
+   "listingUrl": "https://www.trustpilot.com/reviews/6aceb00ec7958b30c7e137bd",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6ac462834ff25714ce77e0ad",
+   "companyId": "tradersync",
+   "company": "TraderSync",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-10-06",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Update about tradersync",
+   "titleI18n": [
+    "Update about tradersync",
+    "TraderSync 업데이트"
+   ],
+   "summary": [
+    "The reviewer says the platform is not professional and that back-end support leaves platform problems unanswered for days.",
+    "플랫폼이 전문적이지 않고, 문제를 문의하면 백엔드 지원팀이 며칠째 답이 없다고 비판한 리뷰."
+   ],
+   "text": "The reviewer says the platform is not professional and that back-end support leaves platform problems unanswered for days.",
+   "topic": "support",
+   "url": "https://www.trustpilot.com/reviews/6ac462834ff25714ce77e0ad",
+   "listingUrl": "https://www.trustpilot.com/reviews/6ac462834ff25714ce77e0ad",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6abfa43e1a0d00eb078541fa",
+   "companyId": "tradersync",
+   "company": "TraderSync",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-10-02",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Tradesync new platform SUCKS",
+   "titleI18n": [
+    "Tradesync new platform SUCKS",
+    "TraderSync 새 플랫폼 최악"
+   ],
+   "summary": [
+    "A long-time user says they were forced onto the redesigned platform, where annotated trades were lost and indicators such as volume must be re-added on every chart, making journaling far slower.",
+    "오래 쓴 사용자가 개편된 플랫폼으로 강제 이전된 뒤 차트에 표시해 둔 거래 주석이 사라졌고, 볼륨 등 지표를 거래마다 다시 추가해야 해 저널링이 훨씬 느려졌다고 불만을 토로한 리뷰."
+   ],
+   "text": "A long-time user says they were forced onto the redesigned platform, where annotated trades were lost and indicators such as volume must be re-added on every chart, making journaling far slower.",
+   "topic": "other",
+   "url": "https://www.trustpilot.com/reviews/6abfa43e1a0d00eb078541fa",
+   "listingUrl": "https://www.trustpilot.com/reviews/6abfa43e1a0d00eb078541fa",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6abed6412b251048ea41f14f",
+   "companyId": "tradersync",
+   "company": "TraderSync",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-10-01",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Terrible System .",
+   "titleI18n": [
+    "Terrible System .",
+    "형편없는 시스템"
+   ],
+   "summary": [
+    "The reviewer says the system does not print trades taken properly, shows no running P&L, will not sync with NinjaTrader, and offers no real support and no refunds.",
+    "체결 내역이 제대로 찍히지 않고 실시간 손익도 없으며 NinjaTrader 연동도 안 되고, 지원과 환불도 없다고 말하는 리뷰."
+   ],
+   "text": "The reviewer says the system does not print trades taken properly, shows no running P&L, will not sync with NinjaTrader, and offers no real support and no refunds.",
+   "topic": "reliability",
+   "url": "https://www.trustpilot.com/reviews/6abed6412b251048ea41f14f",
+   "listingUrl": "https://www.trustpilot.com/reviews/6abed6412b251048ea41f14f",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6a5fa8ac0fd57e06104a9022",
+   "companyId": "tradersync",
+   "company": "TraderSync",
+   "platform": "Trustpilot",
+   "rating": 2,
+   "date": "2026-08-04",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "There are better platforms out there",
+   "titleI18n": [
+    "There are better platforms out there",
+    "더 나은 플랫폼이 있습니다"
+   ],
+   "summary": [
+    "The reviewer says Robinhood is not auto-supported, there are no refunds at all so the trial must be checked carefully, support takes hours to answer, and suggests Kinfo is a better alternative.",
+    "로빈후드 자동 연동이 안 되고 환불이 전혀 없어 무료체험을 꼼꼼히 따져야 하며, 고객지원 응답도 몇 시간 걸린다며 Kinfo라는 무료 대안을 권한 리뷰."
+   ],
+   "text": "The reviewer says Robinhood is not auto-supported, there are no refunds at all so the trial must be checked carefully, support takes hours to answer, and suggests Kinfo is a better alternative.",
+   "topic": "pricing",
+   "url": "https://www.trustpilot.com/reviews/6a5fa8ac0fd57e06104a9022",
+   "listingUrl": "https://www.trustpilot.com/reviews/6a5fa8ac0fd57e06104a9022",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6ad8f36116e131e1faf43212",
+   "companyId": "tradervue",
+   "company": "Tradervue",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-10-21",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "fake promotional reviews",
+   "titleI18n": [
+    "fake promotional reviews",
+    "가짜 홍보 후기에요"
+   ],
+   "summary": [
+    "The reviewer says the main website carries fake promotional reviews that mislead users, and rates the UI below average.",
+    "공식 웹사이트에 이용자와 구매자를 오도하는 가짜 홍보 리뷰가 있고 UI도 평균 이하라고 평가한 리뷰."
+   ],
+   "text": "The reviewer says the main website carries fake promotional reviews that mislead users, and rates the UI below average.",
+   "topic": "trust",
+   "url": "https://www.trustpilot.com/reviews/6ad8f36116e131e1faf43212",
+   "listingUrl": "https://www.trustpilot.com/reviews/6ad8f36116e131e1faf43212",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6ae0ba805ea08b1bec0c97e9",
+   "companyId": "tradesviz",
+   "company": "TradesViz",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-10-27",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Dont sign up unless you want to receive…",
+   "titleI18n": [
+    "Dont sign up unless you want to receive…",
+    "하루 20통 메일 받고 싶지 않으면 가입하지 마세요"
+   ],
+   "summary": [
+    "The reviewer warns not to sign up unless you want about 20 emails a day.",
+    "하루에 약 20통의 메일을 받을 각오가 없다면 가입하지 말라고 경고하는 리뷰."
+   ],
+   "text": "The reviewer warns not to sign up unless you want about 20 emails a day.",
+   "topic": "other",
+   "url": "https://www.trustpilot.com/reviews/6ae0ba805ea08b1bec0c97e9",
+   "listingUrl": "https://www.trustpilot.com/reviews/6ae0ba805ea08b1bec0c97e9",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6aad5a8d6836f15c89dc01e2",
+   "companyId": "tradesviz",
+   "company": "TradesViz",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-09-18",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Pay to View Model - Do not Recommend",
+   "titleI18n": [
+    "Pay to View Model - Do not Recommend",
+    "유료 열람 모델, 추천하지 않음"
+   ],
+   "summary": [
+    "The reviewer says that after cancelling they had to pay to view their own trade notes and plans, and were blocked by chat reps for complaining.",
+    "구독을 해지한 뒤 본인이 작성한 매매 노트와 플랜을 열람하려면 돈을 내야 했고, 불만을 표하면 채팅 상담원에게 차단당했다고 말하는 리뷰."
+   ],
+   "text": "The reviewer says that after cancelling they had to pay to view their own trade notes and plans, and were blocked by chat reps for complaining.",
+   "topic": "pricing",
+   "url": "https://www.trustpilot.com/reviews/6aad5a8d6836f15c89dc01e2",
+   "listingUrl": "https://www.trustpilot.com/reviews/6aad5a8d6836f15c89dc01e2",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "tp-6aa5a49c429ab70319486e60",
+   "companyId": "tradesviz",
+   "company": "TradesViz",
+   "platform": "Trustpilot",
+   "rating": 1,
+   "date": "2026-09-12",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Looked promising, fell short, rude customer service",
+   "titleI18n": [
+    "Looked promising, fell short, rude customer service",
+    "기대와 달리 부족하고 무례한 고객지원"
+   ],
+   "summary": [
+    "The reviewer says the Fidelity import could not tell shares from options, dropped commissions and some rows, and that support blamed the user unfriendly after the trial was cancelled.",
+    "피델리티 가져오기가 주식과 옵션을 구분하지 못하고 수수료와 일부 행을 누락했으며, 체험 취소 후 지원팀이 사용자 탓으로 돌리며 무례하게 대응했다는 리뷰."
+   ],
+   "text": "The reviewer says the Fidelity import could not tell shares from options, dropped commissions and some rows, and that support blamed the user unfriendly after the trial was cancelled.",
+   "topic": "support",
+   "url": "https://www.trustpilot.com/reviews/6aa5a49c429ab70319486e60",
+   "listingUrl": "https://www.trustpilot.com/reviews/6aa5a49c429ab70319486e60",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "as-14624449843",
+   "companyId": "tradersync",
+   "company": "TraderSync",
+   "platform": "App Store (US)",
+   "rating": 2,
+   "date": "2026-10-03",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Navigation confusion",
+   "titleI18n": [
+    "Navigation confusion",
+    "이동이 헷갈려요"
+   ],
+   "summary": [
+    "The reviewer says navigating the app is confusing and it does not feel native, with odd zoom behavior in the filter picker and no clear way back to the trade list.",
+    "앱 이동 동선이 헷갈리고 네이티브 앱 같지 않다고 평가함. 필터 선택 창에서 확대가 되고 거래 목록으로 돌아가는 길도 명확하지 않다고 언급한 리뷰."
+   ],
+   "text": "The reviewer says navigating the app is confusing and it does not feel native, with odd zoom behavior in the filter picker and no clear way back to the trade list.",
+   "topic": "other",
+   "url": "https://apps.apple.com/us/app/tradersync/id1177329277?see-all=reviews",
+   "listingUrl": "https://apps.apple.com/us/app/tradersync/id1177329277?see-all=reviews",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "as-14789369310",
+   "companyId": "tradesviz",
+   "company": "TradesViz",
+   "platform": "App Store (US)",
+   "rating": 1,
+   "date": "2026-11-14",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Can't even log in",
+   "titleI18n": [
+    "Can't even log in",
+    "로그인조차 못 해요"
+   ],
+   "summary": [
+    "The reviewer says they created an account but the app kept rejecting the password, even after resetting it, so they could not use the app at all.",
+    "계정을 만들었는데 비밀번호가 틀리다며 로그인이 계속 거부됐고, 비밀번호를 재설정한 뒤에도 마찬가지라 앱을 전혀 쓸 수 없었다는 리뷰."
+   ],
+   "text": "The reviewer says they created an account but the app kept rejecting the password, even after resetting it, so they could not use the app at all.",
+   "topic": "onboarding",
+   "url": "https://apps.apple.com/us/app/tradesviz-trading-journal/id1643338387?see-all=reviews",
+   "listingUrl": "https://apps.apple.com/us/app/tradesviz-trading-journal/id1643338387?see-all=reviews",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "as-14616686186",
+   "companyId": "tradesviz",
+   "company": "TradesViz",
+   "platform": "App Store (US)",
+   "rating": 1,
+   "date": "2026-10-01",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Rude customer service",
+   "titleI18n": [
+    "Rude customer service",
+    "무례한 고객 응대"
+   ],
+   "summary": [
+    "The reviewer says they were charged the night they cancelled for financial reasons and got back $215 of the $270 they paid, with a 20% fee applied without anyone asking them first.",
+    "재정 문제로 구독을 해지하던 밤에 결제가 이뤄졌고, 낸 270달러 중 215달러만 돌려받았는데 20% 수수료가 동의 없이 적용됐다고 주장한 리뷰."
+   ],
+   "text": "The reviewer says they were charged the night they cancelled for financial reasons and got back $215 of the $270 they paid, with a 20% fee applied without anyone asking them first.",
+   "topic": "pricing",
+   "url": "https://apps.apple.com/us/app/tradesviz-trading-journal/id1643338387?see-all=reviews",
+   "listingUrl": "https://apps.apple.com/us/app/tradesviz-trading-journal/id1643338387?see-all=reviews",
+   "collectedAt": "2026-12-28"
+  },
+  {
+   "id": "as-14527686138",
+   "companyId": "tradesviz",
+   "company": "TradesViz",
+   "platform": "App Store (US)",
+   "rating": 1,
+   "date": "2026-09-08",
+   "dateBasis": "published",
+   "kind": "review",
+   "origin": "public_review_listing",
+   "title": "Useless Journal",
+   "titleI18n": [
+    "Useless Journal",
+    "거래를 저장하지 않는 일지"
+   ],
+   "summary": [
+    "The reviewer says they added several trades but neither the app nor the website saved them.",
+    "거래를 여러 건 입력했는데 앱과 웹사이트 모두 저장하지 않았다는 리뷰."
+   ],
+   "text": "The reviewer says they added several trades but neither the app nor the website saved them.",
+   "topic": "reliability",
+   "url": "https://apps.apple.com/us/app/tradesviz-trading-journal/id1643338387?see-all=reviews",
+   "listingUrl": "https://apps.apple.com/us/app/tradesviz-trading-journal/id1643338387?see-all=reviews",
+   "collectedAt": "2026-12-28"
+  }
+ ],
+ "competitorRatings": [
+  {
+   "companyId": "tradezella",
+   "company": "TradeZella",
+   "platform": "Trustpilot",
+   "rating": 4.8,
+   "reviewCount": 1121,
+   "url": "https://www.trustpilot.com/review/tradezella.com",
+   "collectedAt": "2026-12-28",
+   "notes": "Paid Trustpilot subscription; header read 2026-12-28. Recent 5-star reviews are dominated by praise for named support staff."
+  },
+  {
+   "companyId": "tradezella",
+   "company": "TradeZella",
+   "platform": "App Store (US)",
+   "rating": 0,
+   "reviewCount": 0,
+   "url": "https://apps.apple.com/us/app/supertrader-trading-journal/id1601101836",
+   "collectedAt": "2026-12-28",
+   "notes": "iTunes Search API (US) returned no TradeZella-branded iOS app; top \"tradezella\" hit is a third-party app (SuperTrader)."
+  },
+  {
+   "companyId": "tradersync",
+   "company": "TraderSync",
+   "platform": "Trustpilot",
+   "rating": 4.4,
+   "reviewCount": 338,
+   "url": "https://www.trustpilot.com/review/tradersync.com",
+   "collectedAt": "2026-12-28",
+   "notes": "Header read 2026-12-28; low-star reviews in H2 2026 cluster on the September redesign, sync/printing errors and slow support."
+  },
+  {
+   "companyId": "tradersync",
+   "company": "TraderSync",
+   "platform": "App Store (US)",
+   "rating": 2.71,
+   "reviewCount": 85,
+   "url": "https://apps.apple.com/us/app/tradersync/id1177329277",
+   "collectedAt": "2026-12-28",
+   "notes": "iTunes Lookup/Search API averageUserRating 2.70588 from 85 ratings. Most recent App Store review is 2026-04-29, outside the window."
+  },
+  {
+   "companyId": "tradervue",
+   "company": "Tradervue",
+   "platform": "Trustpilot",
+   "rating": 2.2,
+   "reviewCount": 11,
+   "url": "https://www.trustpilot.com/review/tradervue.com",
+   "collectedAt": "2026-12-28",
+   "notes": "Unclaimed profile; 11 reviews lifetime, only 1 low-star review inside the last 6 months."
+  },
+  {
+   "companyId": "edgewonk",
+   "company": "Edgewonk",
+   "platform": "Trustpilot",
+   "rating": 4.8,
+   "reviewCount": 46,
+   "url": "https://www.trustpilot.com/review/edgewonk.com",
+   "collectedAt": "2026-12-28",
+   "notes": "No 1-2 star reviews in the last 6 months (filter returned 0)."
+  },
+  {
+   "companyId": "tradesviz",
+   "company": "TradesViz",
+   "platform": "Trustpilot",
+   "rating": 3.8,
+   "reviewCount": 73,
+   "url": "https://www.trustpilot.com/review/www.tradesviz.com",
+   "collectedAt": "2026-12-28",
+   "notes": "Header read 2026-12-28."
+  },
+  {
+   "companyId": "tradesviz",
+   "company": "TradesViz",
+   "platform": "App Store (US)",
+   "rating": 3.75,
+   "reviewCount": 12,
+   "url": "https://apps.apple.com/us/app/tradesviz-trading-journal/id1643338387",
+   "collectedAt": "2026-12-28",
+   "notes": "iTunes Search API averageUserRating 3.75 from 12 ratings."
+  },
+  {
+   "companyId": "tradersync",
+   "company": "TraderSync",
+   "platform": "Google Play",
+   "rating": 3.1,
+   "reviewCount": 236,
+   "url": "https://play.google.com/store/apps/details?id=com.tradersync",
+   "collectedAt": "2026-12-28",
+   "notes": "Header read 2026-12-28 (3.1 stars, 236 reviews). The only review in the last 6 months is a 5-star one (Sep 2026); no 1-2 star review inside the window."
+  },
+  {
+   "companyId": "tradesviz",
+   "company": "TradesViz",
+   "platform": "Google Play",
+   "rating": 3.5,
+   "reviewCount": 71,
+   "url": "https://play.google.com/store/apps/details?id=com.tradesviz.tradesviz_app",
+   "collectedAt": "2026-12-28",
+   "notes": "Header read 2026-12-28 (3.5 stars, 71 reviews). Newest 1-star review is from Dec 2025; no 1-2 star review inside the window."
+  }
+ ],
+ "competitorCoverage": {
+  "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+  "checkedAt": "2026-12-28",
+  "pages": [],
+  "counts": {
+   "tradezella": 8,
+   "tradersync": 6,
+   "tradervue": 1,
+   "tradesviz": 6
+  }
+ },
+ "brandLogos": {
+  "edgeflo": "/brand/agent-mochi.webp",
+  "tradezella": "",
+  "tradersync": "",
+  "tradervue": "",
+  "edgewonk": "",
+  "tradesviz": ""
+ },
+ "names": {
+  "edgeflo": "EdgeFlo",
+  "tradezella": "TradeZella",
+  "tradersync": "TraderSync",
+  "tradervue": "Tradervue",
+  "edgewonk": "Edgewonk",
+  "tradesviz": "TradesViz"
+ },
+ "profiles": {
+  "edgeflo": {
+   "model": [
+    "Trading discipline & journaling SaaS (B2C)",
+    "트레이딩 규율·매매일지 SaaS (B2C)"
+   ],
+   "price": [
+    "From $32/mo",
+    "시작가 $32/mo"
+   ],
+   "priceUrl": "https://www.edgeflo.com/pricing",
+   "difference": [
+    "EdgeFlo is a discipline-first trading superapp that combines trade execution, risk guardrails, automated journaling, trading-psychology tools and an AI coach (FloAI) in one web platform for serious retail and funded traders.",
+    "EdgeFlo는 진지한 개인·펀디드 트레이더를 위해 주문 실행, 리스크 가드레일, 자동 매매일지, 트레이딩 심리 도구, AI 코치(FloAI)를 한곳에 모은 '규율 중심' 트레이딩 슈퍼앱이다."
+   ]
+  }
+ },
+ "ownId": "edgeflo"
+}

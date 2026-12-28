@@ -1,0 +1,127 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "EdgeFlo",
+      "domain": "edgeflo.com",
+      "visits": 99620,
+      "mom": 0.1,
+      "search": 42.4,
+      "direct": 24.4,
+      "source": "https://vaneform.com/e/edgeflo-com",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "TraderVue",
+      "domain": "tradervue.com",
+      "visits": 163800,
+      "mom": -19.04,
+      "search": 17,
+      "direct": 72.2,
+      "source": "https://vaneform.com/e/tradervue-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "One of the oldest trade journals (stocks, options, futures, forex) with broker sync, trade sharing and detailed reporting; Silver/Gold plans."
+    },
+    {
+      "name": "TraderSync",
+      "domain": "tradersync.com",
+      "visits": 154690,
+      "mom": -27.65,
+      "search": 12.8,
+      "direct": 71.3,
+      "source": "https://vaneform.com/e/tradersync-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Trading journal plus 'Cypher' AI coach across stocks, options, futures, forex and crypto; markets a year-end sale and tiered plans."
+    },
+    {
+      "name": "Edgewonk",
+      "domain": "edgewonk.com",
+      "visits": 21370,
+      "mom": -4.79,
+      "search": 66,
+      "direct": 21.7,
+      "source": "https://vaneform.com/e/edgewonk-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Forex-focused trading journal with Chart Lab and Psychology Lab; claims to be the best-rated journal on the market."
+    },
+    {
+      "name": "TradeZella",
+      "domain": "tradezella.com",
+      "visits": 1340000,
+      "mom": -28.48,
+      "search": 14.7,
+      "direct": 73.3,
+      "source": "https://vaneform.com/e/tradezella-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "The traffic leader in this set: trading journal, backtesting/playbook, trade replay and 'Zella AI'; 500+ broker and prop-firm integrations claimed."
+    },
+    {
+      "name": "TradesViz",
+      "domain": "tradesviz.com",
+      "visits": 170250,
+      "mom": -24.85,
+      "search": 27,
+      "direct": 58.8,
+      "source": "https://vaneform.com/e/tradesviz-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Trading journal with AI coach, 600+ stats and a free forever trading simulator; monthly plans start at $19.99."
+    },
+    {
+      "name": "Trademetria",
+      "domain": "trademetria.com",
+      "visits": 47200,
+      "mom": 0.25,
+      "search": 36,
+      "direct": 27.9,
+      "source": "https://vaneform.com/e/trademetria-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Trading journal and portfolio tracker with a free plan, Basic and Pro tiers and broker auto-sync."
+    },
+    {
+      "name": "Myfxbook",
+      "domain": "myfxbook.com",
+      "visits": 3300000,
+      "mom": -7.98,
+      "search": 20.1,
+      "direct": 62.7,
+      "source": "https://vaneform.com/e/myfxbook-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Forex trading-account analytics and community: connects MT4/5, cTrader and TradeLocker accounts, builds verified performance statistics and a trades journal, with an economic calendar and calculators; free, Strategy AI from $25/mo."
+    },
+    {
+      "name": "TraderMake",
+      "domain": "tradermake.money",
+      "visits": 681760,
+      "mom": 15.5,
+      "search": 9.5,
+      "direct": 80.5,
+      "source": "https://vaneform.com/e/tradermake-money",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Automated crypto trading journal: read-only exchange keys import every trade with charts, net PnL after fees and funding, an AI coach and voice notes; free Novice plan, paid tiers $6-22/mo."
+    },
+    {
+      "name": "FX Blue",
+      "domain": "fxblue.com",
+      "visits": 328840,
+      "mom": 9.77,
+      "search": 18.8,
+      "direct": 59.8,
+      "source": "https://vaneform.com/e/fxblue-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Free forex trading toolkit: FX Blue Live analyses and publishes MT4/5 and cTrader account history with an equity curve, stats and risk metrics, alongside a trade copier, simulator, sentiment data and prop-challenge testing."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-28",
+  "ratings": [
+    {
+      "companyId": "edgeflo",
+      "company": "EdgeFlo",
+      "platform": "Trustpilot",
+      "rating": 3.8,
+      "reviewCount": 2,
+      "url": "https://www.trustpilot.com/review/edgeflo.com",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 100
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "tp-6b004624275ba0ab58d8df88",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b004624275ba0ab58d8df88",
+      "rating": 5,
+      "titleI18n": [
+        "This app is an absolute game changer!",
+        "이 앱은 정말 게임 체인저예요!"
+      ],
+      "summary": [
+        "The reviewer says EdgeFlo combines smooth chart execution, drag-to-adjust SL/TP, journaling, daily guardrails (max trades per day, max daily loss) and EdgeScore weekly AI discipline reports into one system that stops emotional overtrading, and calls it a complete trading app.",
+        "차트 실행, 드래그로 조정하는 손절·익절, 저널링, 일일 가드레일(하루 최대 거래 수·최대 일 손실), EdgeScore와 주간 AI 규율 리포트가 하나로 묶여 감정적 과매매를 막아준다고 평가하며 \"완성형 트레이딩 앱\"이라고 총평한 리뷰."
+      ]
+    },
+    {
+      "id": "tp-6ae02c78ddad8b66643dfff0",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6ae02c78ddad8b66643dfff0",
+      "rating": 5,
+      "titleI18n": [
+        "This is a great app!",
+        "정말 좋은 앱이에요!"
+      ],
+      "summary": [
+        "A reviewer who finds order placement far easier than on MT5 or cTrader praises EdgeFlo for shipping improvements, acting on user feedback and fixing bugs proactively, and asks for backtesting plus keeping old journal notes when a broker connection is removed.",
+        "MT5나 cTrader에서 직접 주문하기보다 훨씬 편하게 주문한다며, 기능 개선과 사용자 피드백 반영, 버그의 선제적 수정을 칭찬함. 동시에 백테스팅 도입과 브로커 연동 해제 후에도 기존 저널 노트·데이터 보존을 요청한 리뷰."
+      ]
+    }
+  ]
+}
